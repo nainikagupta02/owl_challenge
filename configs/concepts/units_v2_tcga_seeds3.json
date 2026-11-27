@@ -1,0 +1,12 @@
+{
+  "_note": "Report units (2026-11-24), from the pre-registered family analysis (scripts/18_families.py, F = 4): family A split to show the stable, prognostic C10 separately (rule R4); family B split by direction (R3: C19, C29 raise, the rest lower); family C not reproducible enough to name specifically (R2), so a broad label. Names reviewed by a cancer researcher.",
+  "families": {
+    "crowded small glands with enlarged nuclei":      {"kind": "gland",    "colour": "#8b1a1a", "clusters": [10]},
+    "other crowded or irregular glands":              {"kind": "gland",    "colour": "#e07b20", "clusters": [26]},
+    "benign-looking glands and surrounding stroma":   {"kind": "gland",    "colour": "#2e8b3c", "clusters": [1, 2, 3, 6, 7, 9, 15, 16, 17, 18, 23, 27, 30]},
+    "dense fibromuscular stroma":                     {"kind": "stroma",   "colour": "#e8a1b8", "clusters": [0, 4, 12, 20]},
+    "fat and stroma with occasional glands":          {"kind": "stroma",   "colour": "#e6c64c", "clusters": [19, 29]},
+    "other stroma and peripheral tissue (mixed)":     {"kind": "stroma",   "colour": "#9a8fc4", "clusters": [5, 8, 11, 14, 21, 22, 25, 28, 31]},
+    "artefacts (not scored)":                         {"kind": "artefact", "colour": "#d0d0d0", "clusters": [13, 24]}
+  }
+}

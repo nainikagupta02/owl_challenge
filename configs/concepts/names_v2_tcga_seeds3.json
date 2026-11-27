@@ -1,0 +1,226 @@
+{
+  "0": {
+    "name": "dense fibromuscular stroma",
+    "known": true,
+    "artefact": false,
+    "source": "expert notes + tile review + independent image review, 2026-11-23 (DRAFT, awaiting confirmation)",
+    "ink": false
+  },
+  "1": {
+    "name": "cystically dilated lumens with thin lining",
+    "known": true,
+    "artefact": false,
+    "source": "expert notes + tile review + independent image review, 2026-11-23 (DRAFT, awaiting confirmation)",
+    "ink": false
+  },
+  "2": {
+    "name": "benign-type glands with papillary infoldings",
+    "known": true,
+    "artefact": false,
+    "source": "expert notes + tile review + independent image review, 2026-11-23 (DRAFT, awaiting confirmation)",
+    "ink": false
+  },
+  "3": {
+    "name": "fibromuscular stroma with partial gland profiles",
+    "known": true,
+    "artefact": false,
+    "source": "expert notes + tile review + independent image review, 2026-11-23 (DRAFT, awaiting confirmation)",
+    "ink": false
+  },
+  "4": {
+    "name": "smooth-muscle stroma",
+    "known": true,
+    "artefact": false,
+    "source": "expert notes + tile review + independent image review, 2026-11-23 (DRAFT, awaiting confirmation)",
+    "ink": false
+  },
+  "5": {
+    "name": "pale-to-moderately dense fibromuscular stroma",
+    "known": true,
+    "artefact": false,
+    "source": "expert notes + tile review + independent image review, 2026-11-23 (DRAFT, awaiting confirmation)",
+    "ink": false
+  },
+  "6": {
+    "name": "pale gland epithelium at a stromal interface",
+    "known": true,
+    "artefact": false,
+    "source": "expert notes + tile review + independent image review, 2026-11-23 (DRAFT, awaiting confirmation)",
+    "ink": false
+  },
+  "7": {
+    "name": "stroma next to glands (mixed)",
+    "known": true,
+    "artefact": false,
+    "source": "expert notes + tile review + independent image review, 2026-11-23 (DRAFT, awaiting confirmation)",
+    "ink": false
+  },
+  "8": {
+    "name": "loose connective tissue, sometimes with nerves or vessels",
+    "known": true,
+    "artefact": false,
+    "source": "expert notes + tile review + independent image review, 2026-11-23 (DRAFT, awaiting confirmation)",
+    "ink": false
+  },
+  "9": {
+    "name": "benign-type glands in looser cellular stroma",
+    "known": true,
+    "artefact": false,
+    "source": "expert notes + tile review + independent image review, 2026-11-23 (DRAFT, awaiting confirmation)",
+    "ink": false
+  },
+  "10": {
+    "name": "crowded small infiltrative glands with enlarged nuclei",
+    "known": true,
+    "artefact": false,
+    "source": "expert notes + tile review + independent image review, 2026-11-23 (DRAFT, awaiting confirmation)",
+    "ink": false
+  },
+  "11": {
+    "name": "fragmented fatty edge tissue, sometimes inked",
+    "known": true,
+    "artefact": false,
+    "source": "expert notes + tile review + independent image review, 2026-11-23 (DRAFT, awaiting confirmation)",
+    "ink": false
+  },
+  "12": {
+    "name": "dense smooth-muscle bundles",
+    "known": true,
+    "artefact": false,
+    "source": "expert notes + tile review + independent image review, 2026-11-23 (DRAFT, awaiting confirmation)",
+    "ink": false
+  },
+  "13": {
+    "name": "background: glass, mounting medium, bubbles",
+    "known": true,
+    "artefact": true,
+    "source": "expert notes + tile review + independent image review, 2026-11-23 (DRAFT, awaiting confirmation)",
+    "ink": false
+  },
+  "14": {
+    "name": "fibromuscular stroma (varied)",
+    "known": true,
+    "artefact": false,
+    "source": "expert notes + tile review + independent image review, 2026-11-23 (DRAFT, awaiting confirmation)",
+    "ink": false
+  },
+  "15": {
+    "name": "small glands in cellular fibromuscular stroma",
+    "known": true,
+    "artefact": false,
+    "source": "expert notes + tile review + independent image review, 2026-11-23 (DRAFT, awaiting confirmation)",
+    "ink": false
+  },
+  "16": {
+    "name": "stroma bordering benign-type glands and lumens",
+    "known": true,
+    "artefact": false,
+    "source": "expert notes + tile review + independent image review, 2026-11-23 (DRAFT, awaiting confirmation)",
+    "ink": false
+  },
+  "17": {
+    "name": "gland epithelium in stroma, occasional luminal secretions",
+    "known": true,
+    "artefact": false,
+    "source": "expert notes + tile review + independent image review, 2026-11-23 (DRAFT, awaiting confirmation)",
+    "ink": false
+  },
+  "18": {
+    "name": "folded glands with tall pale epithelium",
+    "known": true,
+    "artefact": false,
+    "source": "expert notes + tile review + independent image review, 2026-11-23 (DRAFT, awaiting confirmation)",
+    "ink": false
+  },
+  "19": {
+    "name": "fat with adjacent loose stroma",
+    "known": true,
+    "artefact": false,
+    "source": "expert notes + tile review + independent image review, 2026-11-23 (DRAFT, awaiting confirmation)",
+    "ink": false
+  },
+  "20": {
+    "name": "loose muscular stroma",
+    "known": true,
+    "artefact": false,
+    "source": "expert notes + tile review + independent image review, 2026-11-23 (DRAFT, awaiting confirmation)",
+    "ink": false
+  },
+  "21": {
+    "name": "skeletal muscle with adjacent fibromuscular stroma",
+    "known": true,
+    "artefact": false,
+    "source": "expert notes + tile review + independent image review, 2026-11-23 (DRAFT, awaiting confirmation)",
+    "ink": false
+  },
+  "22": {
+    "name": "cellular fibromuscular stroma with focal inflammatory cells",
+    "known": true,
+    "artefact": false,
+    "source": "expert notes + tile review + independent image review, 2026-11-23 (DRAFT, awaiting confirmation)",
+    "ink": false
+  },
+  "23": {
+    "name": "stroma around benign-type glands and vessels",
+    "known": true,
+    "artefact": false,
+    "source": "expert notes + tile review + independent image review, 2026-11-23 (DRAFT, awaiting confirmation)",
+    "ink": false
+  },
+  "24": {
+    "name": "out-of-focus tissue",
+    "known": true,
+    "artefact": true,
+    "source": "expert notes + tile review + independent image review, 2026-11-23 (DRAFT, awaiting confirmation)",
+    "ink": false
+  },
+  "25": {
+    "name": "tissue edge, frequently inked",
+    "known": true,
+    "artefact": false,
+    "source": "expert notes + tile review + independent image review, 2026-11-23 (DRAFT, awaiting confirmation)",
+    "ink": true
+  },
+  "26": {
+    "name": "medium-sized irregular glands with enlarged nuclei",
+    "known": true,
+    "artefact": false,
+    "source": "expert notes + tile review + independent image review, 2026-11-23 (DRAFT, awaiting confirmation)",
+    "ink": false
+  },
+  "27": {
+    "name": "small glands in mixed fibromuscular stroma, focal inflammation",
+    "known": true,
+    "artefact": false,
+    "source": "expert notes + tile review + independent image review, 2026-11-23 (DRAFT, awaiting confirmation)",
+    "ink": false
+  },
+  "28": {
+    "name": "fibromuscular stroma with focal lymphocytes",
+    "known": true,
+    "artefact": false,
+    "source": "expert notes + tile review + independent image review, 2026-11-23 (DRAFT, awaiting confirmation)",
+    "ink": false
+  },
+  "29": {
+    "name": "fibromuscular stroma with occasional glands",
+    "known": true,
+    "artefact": false,
+    "source": "expert notes + tile review + independent image review, 2026-11-23 (DRAFT, awaiting confirmation)",
+    "ink": false
+  },
+  "30": {
+    "name": "benign-type glands with infoldings in dense stroma",
+    "known": true,
+    "artefact": false,
+    "source": "expert notes + tile review + independent image review, 2026-11-23 (DRAFT, awaiting confirmation)",
+    "ink": false
+  },
+  "31": {
+    "name": "loose stroma, often with fat",
+    "known": true,
+    "artefact": false,
+    "source": "expert notes + tile review + independent image review, 2026-11-23 (DRAFT, awaiting confirmation)",
+    "ink": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "_note": "Draft tissue families of the 32 clusters (2026-11-24), for the pattern map, the mixed-tissue label and the diagnostics. kind: gland | stroma | other | artefact.",
+  "families": {
+    "crowded / irregular glands":            {"kind": "gland",    "colour": "#8b1a1a", "clusters": [10, 26]},
+    "small glands in stroma":                {"kind": "gland",    "colour": "#e07b20", "clusters": [15, 27]},
+    "benign-type glands and lumens":         {"kind": "gland",    "colour": "#2e8b3c", "clusters": [1, 2, 6, 9, 17, 18, 30]},
+    "gland edges and periglandular stroma":  {"kind": "stroma",   "colour": "#9fd38a", "clusters": [3, 7, 16, 23, 29]},
+    "dense / muscular stroma":               {"kind": "stroma",   "colour": "#e8a1b8", "clusters": [0, 4, 5, 12, 14, 20]},
+    "cellular / inflamed stroma":            {"kind": "stroma",   "colour": "#7b4fa0", "clusters": [22, 28]},
+    "skeletal muscle, loose tissue and fat": {"kind": "other",    "colour": "#e6c64c", "clusters": [8, 11, 19, 21, 31]},
+    "inked tissue edge":                     {"kind": "other",    "colour": "#222222", "clusters": [25]},
+    "artefacts (not scored)":                {"kind": "artefact", "colour": "#d0d0d0", "clusters": [13, 24]}
+  }
+}

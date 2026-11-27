@@ -1,0 +1,38 @@
+# package metadata and dependencies
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+license = { text = "Apache-2.0" }
+name = "owl"
+version = "0.1.0"
+description = "OWL challenge: interpretable time-to-BCR prediction from prostatectomy WSIs"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "pandas",
+    "scipy",
+    "h5py",
+    "pyyaml",
+    "pillow",
+    "tiffslide",
+    "SimpleITK",
+    "scikit-image",
+    "scikit-learn",
+    "matplotlib",
+    "torch",
+    "torchvision",
+    "timm==1.0.15",
+    "tqdm",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "lifelines", "scikit-survival", "huggingface_hub>=0.34,<1.0"]
+readers = ["openslide-python", "openslide-bin", "pyvips[binary]"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

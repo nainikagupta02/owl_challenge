@@ -1,0 +1,6 @@
+# copy to configs/paths.yaml and set data and output paths
+wsi_dir: /path/to/labshare/owl/data/images
+mask_dir: /path/to/labshare/owl/data/tissue_masks
+labels_csv: /path/to/labshare/owl/data/labels/training_labels.csv
+work_dir: /path/to/labshare/owl/outputs
+weights_dir: /path/to/labshare/owl/weights

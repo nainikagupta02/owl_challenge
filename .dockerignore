@@ -1,0 +1,7 @@
+*
+!src/
+!pyproject.toml
+!submission/app.py
+!submission/inference.py
+!submission/requirements.txt
+**/__pycache__

@@ -1,0 +1,3 @@
+# attribution and faithfulness settings
+method: contribution_centred
+top_k_tiles: 16

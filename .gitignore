@@ -1,0 +1,30 @@
+# data and large artifacts
+data/
+outputs/
+*.h5
+*.pt
+*.pth
+*.tar.gz
+*.tif
+*.tiff
+!submission/test/input/**/*.mha
+
+# machine-specific config
+configs/paths.yaml
+
+# python
+__pycache__/
+*.egg-info/
+.venv/
+.ipynb_checkpoints/
+
+# submission test run artifacts
+submission/test/output/
+submission/test/.staging_*/
+submission/model/*
+!submission/model/README.md
+
+# slurm logs
+slurm/logs/*
+!slurm/logs/.gitkeep
+.DS_Store
