@@ -2,7 +2,7 @@
 
 Code for the [OWL challenge](https://owl.grand-challenge.org/) (team CaHoots). From one prostatectomy H&E
 whole-slide image, the algorithm predicts time to biochemical recurrence and explains each prediction with
-an attribution map and a 5-page report.
+an attribution heatmap and a 5-page report.
 
 ## Method in brief
 
@@ -12,8 +12,9 @@ an attribution map and a 5-page report.
 - Trained on the OWL cohort plus TCGA-PRAD (stratified Cox), 5 folds x 3 seeds, all 15 networks at test time
 - Outputs: restricted mean survival time (ranking score), risk class from its training tertiles,
   8-bit heatmap TIFF, PDF report
-- Report explains predictions with tissue groups that passed pre-registered reproducibility tests
-- Cross-validated C-index 0.702 (95% CI 0.637-0.766) on 508 OWL patients
+- Report explains predictions with tissue groups that passed stability rules fixed in advance
+- Cross-validated C-index 0.702 (95% CI 0.637-0.766) on 508 OWL patients (artefact-filter cluster centres
+  fitted on the same cohort without labels)
 
 ## Layout
 
@@ -40,7 +41,7 @@ python scripts/00_fetch_encoder.py --encoder virchow2
 
 Data are not included. OWL data: from the challenge's data page.
 TCGA-PRAD: `scripts/tcga_manifest.py`, `slurm/tcga_download.sbatch`, `scripts/tcga_labels.py`.
-GrandQC masks (Zenodo 14041578): `scripts/tcga_grandqc_masks.py`.
+GrandQC masks (Zenodo 14041578, CC BY-NC-SA): `scripts/tcga_grandqc_masks.py`.
 
 ## Pipeline
 
@@ -63,7 +64,7 @@ GrandQC masks (Zenodo 14041578): `scripts/tcga_grandqc_masks.py`.
 ./submission/do_save.sh        # image tarball; upload the model directory as a separate tarball
 ```
 
-The container runs offline on a T4 (under 59 min per case). Model weights are not in this repository.
+The container runs offline on a T4 (largest OWL slide: 34 min, limit 59 min). Model weights are not in this repository.
 
 ## Tests
 
