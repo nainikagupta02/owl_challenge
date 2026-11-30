@@ -1,5 +1,5 @@
 {
-  "_note": "Report units (2026-11-24), from the pre-registered family analysis (scripts/18_families.py, F = 4): family A split to show the stable, prognostic C10 separately (rule R4); family B split by direction (R3: C19, C29 raise, the rest lower); family C not reproducible enough to name specifically (R2), so a broad label. Names reviewed by a cancer researcher.",
+  "_note": "Report units (2026-11-24), from the family analysis with stability rules fixed in advance (scripts/18_families.py, F = 4): family A split to show the stable, prognostic C10 separately (rule R4); family B split by direction (R3: C19, C29 raise, the rest lower); family C not reproducible enough to name specifically (R2), so a broad label. Names reviewed by a cancer researcher.",
   "families": {
     "crowded small glands with enlarged nuclei":      {"kind": "gland",    "colour": "#8b1a1a", "clusters": [10]},
     "other crowded or irregular glands":              {"kind": "gland",    "colour": "#e07b20", "clusters": [26]},

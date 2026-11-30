@@ -1,4 +1,4 @@
-# tissue families with pre-registered stability rules
+# tissue families with stability rules fixed in advance
 import argparse
 import json
 
